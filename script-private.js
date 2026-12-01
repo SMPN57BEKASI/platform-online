@@ -81,28 +81,28 @@ const laporanLinks = [
    ========================================= */
 const sumatifLinks = [
     {
-        title: "Pembuatan Soal Sumatif Akhir Semester Kelas 7",
+        title: "Nilai Sumatif Akhir Semester Ganjil Kelas 7",
         description: "Semester Ganjil",
         icon: "🎯",
-        url: "https://drive.google.com/drive/folders/1WvAOFH-n-tdsVCVHLg78GgJ2-zbMaEp2?usp=sharing"
+        url: "https://drive.google.com/drive/folders/1mrmNswPar74KQ4p-cuCQ1UVDDu04h8j2?usp=sharing"
     },
     {
-        title: "Pembuatan Soal Sumatif Akhir Semester Kelas 8",
+        title: "Nilai Sumatif Akhir Semester Ganjil Kelas 8",
         description: "Semester Ganjil.",
         icon: "📝",
-        url: "https://drive.google.com/drive/folders/1Yfvx0M1QHFminPjze67iekSZ22oL1BgX?usp=sharing"
+        url: "https://drive.google.com/drive/folders/189YmrPhgv4S4s9Gj_LHMlPD48jBBcO3N?usp=sharing"
     },
     {
-        title: "Pembuatan Soal Sumatif Akhir Semester Kelas 9",
+        title: "Nilai Sumatif Akhir Semester Ganjil Kelas 9",
         description: "Semester Ganjil",
         icon: "✅",
-        url: "https://drive.google.com/drive/folders/1ogSnuKF6upFWHODvjXq97sYKAzVShKHL?usp=sharing"
+        url: "https://drive.google.com/drive/folders/1NctCGMj1PlImmHga6Ew_8ODMR4Ruaq9u?usp=sharing"
     },
      {
-        title: "Kartu Soal",
+        title: "Link Soal Untuk Koreksi Ujian Kertas",
         description: "PSAS GANJIL 2026-2027",
         icon: "📝",
-        url: "https://drive.google.com/drive/folders/1KQ5C7LouRoh8bcaPWP_ey0zIy0hmmhH4?usp=sharing"
+        url: "-----"
     },
 ];
 
