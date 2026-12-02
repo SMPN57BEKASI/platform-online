@@ -102,7 +102,7 @@ const sumatifLinks = [
         title: "Link Soal Untuk Koreksi Ujian Kertas",
         description: "PSAS GANJIL 2026-2027",
         icon: "📝",
-        url: "-----"
+        url: "https://docs.google.com/document/d/1nZzkDMbhEoWYFKBGsIgraKtfYaSFy7M5UVs-FpyQmGw/edit?usp=sharing"
     },
 ];
 
