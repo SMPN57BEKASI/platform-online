@@ -80,7 +80,25 @@ const laporanLinks = [
    4. DATA SUMATIF
    ========================================= */
 const sumatifLinks = [
+   {
+        title: "Nilai Sumatif Tengah Semester Ganjil Kelas 7",
+        description: "Semester Ganjil",
+        icon: "🎯",
+        url: "https://drive.google.com/drive/folders/1I2lHgoY3ZO6sbX1Olp2ucAgYnPZjSA0j?usp=sharing"
+    },
     {
+        title: "Nilai Sumatif Tengah Semester Ganjil Kelas 8",
+        description: "Semester Ganjil.",
+        icon: "📝",
+        url: "https://drive.google.com/drive/folders/1h6LH3Yx4PKOkiCFburdJHAaRxPv1X1df?usp=sharing"
+    },
+    {
+        title: "Nilai Sumatif Tengah Semester Ganjil Kelas 9",
+        description: "Semester Ganjil",
+        icon: "✅",
+        url: "https://drive.google.com/drive/folders/1x93zA4gqxHkTXHgDd7eTxXPs6sUMRZlw?usp=sharing"
+    }, 
+   {
         title: "Nilai Sumatif Akhir Semester Ganjil Kelas 7",
         description: "Semester Ganjil",
         icon: "🎯",
